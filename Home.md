@@ -77,4 +77,4 @@ The Genbank files have a certain "flat" file format (http://www.ncbi.nlm.nih.gov
 ***
 
 
-Luckily some nice people have made packages that let you search it by "field names" e.g. you can extract the "isolation_source".
+Luckily some nice people have made packages that let you search it by "field names" e.g. you can extract the "isolation_source". Extracting the field in the file above would provide you with the text string "Mesophilic anaerobic sludge treating palm oil mill effluent" telling you something about the place where you might find this organism.
