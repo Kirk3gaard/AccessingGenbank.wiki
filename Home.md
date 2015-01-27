@@ -11,11 +11,7 @@ Why would you do this? To search for e.g. habitats where a certain group of micr
 
 The Genbank files have a certain "flat" file format (http://www.ncbi.nlm.nih.gov/Sitemap/samplerecord.html) with some informations such as the sequence data, accession IDs, author and publication. 
 
-
-***
-
-
-LOCUS       AB290396                1145 bp    DNA     linear   ENV 04-JUL-2007
+`LOCUS       AB290396                1145 bp    DNA     linear   ENV 04-JUL-2007
 DEFINITION  Uncultured bacterium gene for 16S ribosomal RNA, partial sequence,
             clone: MBF16_34.
 ACCESSION   AB290396
@@ -71,7 +67,10 @@ ORIGIN
      1021 cgcggtgaat acgttcccgg gccttgtaca caccgcccgt caagccatgg gaatcgccag
      1081 cactcgaagt cgctggccta accgcaaggg gggaggcgcc gaaagtgaag ccgatgactg
      1141 gggct
-//
+//`
+***
+
+
 
 ***
 
